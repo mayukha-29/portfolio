@@ -57,13 +57,13 @@ h2 {
 }
 
 .profile-pic {
-  width: 150px;        /* controls size */
-  height: 150px;       /* keep same as width */
-  border-radius: 50%;  /* makes it a circle */
-  object-fit: cover;   /* prevents stretching */
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
   display: block;
-  margin: 20px auto;   /* centers it horizontally */
-  border: 3px solid #ff69b4; /* optional cute pink border */
+  margin: 20px auto;
+  border: 4px solid hotpink;
 }
 .profile-pic:hover {
   transform: scale(1.05);

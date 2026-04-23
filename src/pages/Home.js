@@ -3,7 +3,7 @@ function Home() {
   return (
     <div className="container">
       <h1>My Portfolio</h1>
-      <img src="/me.jpeg" alt="profile" className="profile-pic" />
+   <img src={profile} alt="profile" className="profile-pic" />
 
       <div className="card">
         <h2>About Me</h2>
