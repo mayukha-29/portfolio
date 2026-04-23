@@ -1,38 +1,71 @@
-.App {
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+/* Center content */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Navbar */
+nav {
+  background-color: #1f1f1f;
+  padding: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+nav a {
+  color: #e0e0e0;
+  margin: 0 15px;
+  text-decoration: none;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+nav a:hover {
+  color: #ff69b4;
 }
 
-.App-link {
-  color: #61dafb;
+nav a.active {
+  font-weight: bold;
+  border-bottom: 2px solid #ff69b4;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card {
+  background-color: #1f1f1f;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  transition: all 0.3s ease; /* smooth animation */
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.25);
+}
+
+/* Headings */
+h1 {
+  color: #ff69b4;
+}
+
+h2 {
+  color: #cccccc;
+}
+
+.profile-pic {
+  width: 150px;        /* controls size */
+  height: 150px;       /* keep same as width */
+  border-radius: 50%;  /* makes it a circle */
+  object-fit: cover;   /* prevents stretching */
+  display: block;
+  margin: 20px auto;   /* centers it horizontally */
+  border: 3px solid #ff69b4; /* optional cute pink border */
+}
+.profile-pic:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
 }
